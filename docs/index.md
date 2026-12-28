@@ -33,4 +33,4 @@ More projects are listed in the [dwg7 organization](https://github.com/dwg7).
 
 ---
 
-This list is refreshed periodically. Last updated: 2026-12-21.
+This list is refreshed periodically. Last updated: 2026-12-28.
